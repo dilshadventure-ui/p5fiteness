@@ -1,0 +1,6 @@
+{
+  "name": "P5 Fitness 78",
+  "description": "P5 Fitness 78 at Mahagun Mart, Sector 78, Noida — Modern strength training, cardio, Zumba, yoga, and certified personal coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
